@@ -1,0 +1,46 @@
+# OS & Editor Artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Environment & Local Secrets
+.env
+.env.*
+*.pem
+*.key
+secrets/
+
+# Logs & Temporary Runtime Output
+*.log
+logs/
+tmp/
+temp/
+
+# Live Agent Workspace Outputs (prevent accidental commit of private business data)
+single-company/workspace/Docs/*
+!single-company/workspace/Docs/.gitkeep
+single-company/workspace/Drafts/*
+!single-company/workspace/Drafts/.gitkeep
+single-company/workspace/Daily-Reports/*.md
+!single-company/workspace/Daily-Reports/*.template.md
+single-company/workspace/Overnight-Logs/*.md
+!single-company/workspace/Overnight-Logs/*.template.md
+single-company/workspace/Muster-Reports/*.md
+!single-company/workspace/Muster-Reports/*.template.md
+single-company/workspace/Operations/Task-Cadence.md
+
+multi-company/workspace/executive-assistant/Muster-Reports/*.md
+!multi-company/workspace/executive-assistant/Muster-Reports/*.template.md
+multi-company/workspace/executive-assistant/Escalations/*.md
+!multi-company/workspace/executive-assistant/Escalations/*.template.md
+multi-company/workspace/entities/*/Docs/*
+multi-company/workspace/entities/*/Drafts/*
+multi-company/workspace/entities/*/Daily-Reports/*.md
+!multi-company/workspace/entities/*/Daily-Reports/*.template.md
+multi-company/workspace/entities/*/Overnight-Logs/*.md
+!multi-company/workspace/entities/*/Overnight-Logs/*.template.md
+multi-company/workspace/entities/*/Operations/Task-Cadence.md
